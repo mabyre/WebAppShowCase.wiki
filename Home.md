@@ -3,4 +3,6 @@ This is the SoDevLog's Open Source project for a web application that is a "show
 
 Here is the front page, that let you understand a litte what you will able to do with WebAppShowCase
 
+![Front Page](http://images.sodevlog.fr/2016-04-27_10h21_29.png)
+
 [Dynamic Showcase Front Page](https://drive.google.com/open?id=0B0LAaGkLHCctV0lfWnAtWlIwMW8)
